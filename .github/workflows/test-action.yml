@@ -1,0 +1,12 @@
+name: TDS GitHub Actions Test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: 22f3001706@ds.study.iitm.ac.in
+        run: echo "Hello, world!"
